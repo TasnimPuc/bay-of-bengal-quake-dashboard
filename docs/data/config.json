@@ -1,0 +1,71 @@
+{
+ "region": {
+  "min_lat": 5.0,
+  "max_lat": 28.5,
+  "min_lon": 80.0,
+  "max_lon": 100.0
+ },
+ "cities": [
+  {
+   "name": "ঢাকা",
+   "en": "Dhaka",
+   "lat": 23.8103,
+   "lon": 90.4125,
+   "bd": true
+  },
+  {
+   "name": "চট্টগ্রাম",
+   "en": "Chattogram",
+   "lat": 22.3569,
+   "lon": 91.7832,
+   "bd": true
+  },
+  {
+   "name": "সিলেট",
+   "en": "Sylhet",
+   "lat": 24.8949,
+   "lon": 91.8687,
+   "bd": true
+  },
+  {
+   "name": "কক্সবাজার",
+   "en": "Cox's Bazar",
+   "lat": 21.4272,
+   "lon": 92.0058,
+   "bd": true
+  },
+  {
+   "name": "রাজশাহী",
+   "en": "Rajshahi",
+   "lat": 24.3745,
+   "lon": 88.6042,
+   "bd": true
+  },
+  {
+   "name": "খুলনা",
+   "en": "Khulna",
+   "lat": 22.8456,
+   "lon": 89.5403,
+   "bd": true
+  },
+  {
+   "name": "কলকাতা",
+   "en": "Kolkata",
+   "lat": 22.5726,
+   "lon": 88.3639,
+   "bd": false
+  },
+  {
+   "name": "ইয়াঙ্গুন",
+   "en": "Yangon",
+   "lat": 16.8409,
+   "lon": 96.1735,
+   "bd": false
+  }
+ ],
+ "alert": {
+  "enabled": true,
+  "min_magnitude": 5.0,
+  "radius_km": 600
+ }
+}

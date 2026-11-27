@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>বঙ্গোপসাগর অঞ্চলের ভূমিকম্প ড্যাশবোর্ড</title>
+  <meta name="description" content="Real-time and historical earthquakes around Bangladesh and the Bay of Bengal (USGS data).">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🌏 বঙ্গোপসাগর অঞ্চলের ভূমিকম্প</h1>
+  <p class="muted">বাংলাদেশ, মিয়ানমার, উত্তর-পূর্ব ভারত ও আন্দামান অঞ্চল · উৎস: USGS · <span id="upd">লোড হচ্ছে…</span></p>
+</header>
+<main>
+  <section class="controls card">
+    <label>সময়কাল
+      <select id="period">
+        <option value="7">গত ৭ দিন</option><option value="30" selected>গত ৩০ দিন</option><option value="365">গত ১ বছর</option>
+        <option value="3650">গত ১০ বছর</option><option value="0">সব (১৯৭৩ থেকে)</option>
+      </select></label>
+    <label>সর্বনিম্ন মাত্রা <b id="mmv">4.0</b>
+      <input id="minmag" type="range" min="4" max="7" step="0.5" value="4"></label>
+    <label>দূরত্ব
+      <select id="near"><option value="">পুরো অঞ্চল</option></select></label>
+  </section>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="card wide"><div id="map"></div>
+    <p class="muted small">বৃত্তের আকার = মাত্রা · রং = গভীরতা (<span class="d0">● &lt; ৭০ কিমি</span> <span class="d1">● ৭০–৩০০</span> <span class="d2">● &gt; ৩০০</span>)</p></section>
+
+  <section class="card"><h2>মাত্রা বনাম সময়</h2><div id="tm"></div></section>
+  <section class="card"><h2>বছরভিত্তিক সংখ্যা (পুরো ক্যাটালগ)</h2><div id="yr"></div></section>
+  <section class="card"><h2>গুটেনবার্গ–রিখটার সম্পর্ক</h2><div id="gr"></div><p class="muted small" id="grtxt"></p></section>
+  <section class="card"><h2>সাম্প্রতিক ভূমিকম্প</h2><div class="tablewrap"><table id="tbl"></table></div></section>
+</main>
+<footer class="muted small">
+  Data: <a href="https://earthquake.usgs.gov/">U.S. Geological Survey</a> (public domain). Map © OpenStreetMap contributors.
+  প্রাথমিক তথ্য পরে সংশোধন হতে পারে। জরুরি তথ্যের জন্য বাংলাদেশ আবহাওয়া অধিদপ্তর অনুসরণ করুন।
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="charts.js"></script>
+<script src="quake.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
