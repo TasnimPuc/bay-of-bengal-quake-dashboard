@@ -1,5 +1,7 @@
 # Bay of Bengal Earthquake Dashboard 🌏
 
+![repo health](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/TasnimPuc/bd-rooftop-solar-calculator/main/.github/health/badge.json)
+
 A live map and trend view of earthquakes around **Bangladesh, Myanmar, North-East India, the Andaman–Nicobar arc and
 the Bay of Bengal**, in Bengali. Built only on free data (USGS) and free hosting (GitHub Pages + GitHub Actions).
 
