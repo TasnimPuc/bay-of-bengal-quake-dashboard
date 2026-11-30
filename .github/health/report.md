@@ -1,12 +1,12 @@
 # Repo health: [TasnimPuc/bay-of-bengal-quake-dashboard](https://github.com/TasnimPuc/bay-of-bengal-quake-dashboard)
 
-**Score 54/100 · grade D**  
-![health](https://img.shields.io/badge/health-54%2F100-orange)  
-_2026-11-27T16:52Z · window 90 days · 21 API calls_
+**Score 59/100 · grade C**  
+![health](https://img.shields.io/badge/health-59%2F100-yellow)  
+_2026-11-30T04:39Z · window 90 days · 21 API calls_
 
 | Area | Score | |
 |---|---:|---|
-| Activity | 19.6/25 | `████████░░` |
+| Activity | 24.6/25 | `██████████` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 10/20 | `█████░░░░░` |
 | CI & dependency updates | 12/15 | `████████░░` |
@@ -15,6 +15,7 @@ _2026-11-27T16:52Z · window 90 days · 21 API calls_
 
 ## Findings
 
+- 🟠 Bus factor 1: one person made most commits this year.
 - 🟡 Missing contributing.
 - 🟡 Missing code of conduct.
 - 🟡 Missing issue template.
@@ -29,8 +30,8 @@ _2026-11-27T16:52Z · window 90 days · 21 API calls_
 |---|---|
 | Stars / forks | 0 / 0 |
 | Language · licence | Python · MIT |
-| Days since last push | 0.0 |
-| Commits (90 d / 365 d) | 6 / 6 |
+| Days since last push | 0.01 |
+| Commits (90 d / 365 d) | 27 / 27 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -38,7 +39,7 @@ _2026-11-27T16:52Z · window 90 days · 21 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 0 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 9 runs) | 4 · 100% |
+| Workflows · CI success (last 50 runs) | 4 · 100% |
 | Dependency bot | — |
 | Releases · last · median gap | 0 · — · — |
 
