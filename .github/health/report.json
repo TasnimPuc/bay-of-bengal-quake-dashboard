@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/bay-of-bengal-quake-dashboard",
     "url": "https://github.com/TasnimPuc/bay-of-bengal-quake-dashboard",
-    "generated": "2026-11-30T04:39Z",
+    "generated": "2026-12-07T04:38Z",
     "window_days": 90,
     "description": "Live + historical earthquake dashboard for Bangladesh & the Bay of Bengal (USGS) \u2014 map, magnitude-time, Gutenberg\u2013Richter b-value, nearest-city distances, Bengali Telegram alerts.",
     "topics": [
@@ -24,10 +24,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-27T10:22:58Z",
-    "pushed": "2026-11-30T04:26:07Z",
+    "pushed": "2026-12-07T04:23:40Z",
     "days_since_push": 0.01,
-    "commits_window": 27,
-    "commits_year": 27,
+    "commits_window": 84,
+    "commits_year": 84,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -71,7 +71,7 @@
     "grade": "C",
     "parts": {
       "activity": {
-        "score": 24.6,
+        "score": 25.0,
         "max": 25
       },
       "community": {
